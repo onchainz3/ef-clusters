@@ -1232,6 +1232,7 @@ addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h &
 $('switch').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   go(b.dataset.id);
+  scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 });
 ['gallery','deckSlot','bgSlot'].forEach(id => $(id).addEventListener('click', e => {
   const ss = e.target.closest('.ss'); if (!ss) return;
