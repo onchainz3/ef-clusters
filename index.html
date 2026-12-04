@@ -24,7 +24,7 @@
   color-scheme:light;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-display);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-display);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-anchor:none}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -1232,7 +1232,9 @@ addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h &
 $('switch').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   go(b.dataset.id);
-  scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  // Instant, not smooth: switching clusters is a page change, not an in-page jump,
+  // and an animated scroll risks losing a race with the content swap / scroll anchoring.
+  scrollTo(0, 0);
 });
 ['gallery','deckSlot','bgSlot'].forEach(id => $(id).addEventListener('click', e => {
   const ss = e.target.closest('.ss'); if (!ss) return;
