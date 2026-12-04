@@ -6,7 +6,7 @@
 <title>Cluster deck builder</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style id="slidecss">
 /* ---------- Slide (1456 × 819 design units) ---------- */
@@ -167,7 +167,7 @@ button{cursor:pointer}
 
 .app{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%}
 .top{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--c-line);background:var(--c-panel)}
-.top .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-family:'Funnel Display','Funnel Sans',sans-serif;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
+.top .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-family:'Funnel Display',sans-serif;font-size:18px;letter-spacing:-.01em;white-space:nowrap}
 .top .logo i{display:block;width:12px;height:22px;background:var(--lime)}
 .top .back{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:6px;border:1px solid var(--c-line);color:var(--c-text);text-decoration:none;font-size:18px;line-height:1;flex:none}
 .top .back:hover{border-color:var(--c-mute)}
@@ -255,7 +255,7 @@ button{cursor:pointer}
 
 .modal{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(10,13,37,.66);display:grid;place-items:center;z-index:50;padding:20px}
 .mcard{background:var(--c-panel);color:var(--c-text);border-radius:12px;width:100%;max-width:780px;max-height:90vh;overflow:auto;padding:22px 22px 24px}
-.mcard h3{margin:0 0 4px;font-family:'Funnel Display','Funnel Sans',sans-serif;font-size:24px;font-weight:800;letter-spacing:-.01em}
+.mcard h3{margin:0 0 4px;font-family:'Funnel Display',sans-serif;font-size:24px;font-weight:800;letter-spacing:-.01em}
 .mcard p{margin:0 0 16px;color:var(--c-mute)}
 .mhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 .mgal{display:grid;grid-template-columns:repeat(auto-fill,216px);gap:16px;justify-content:center}
@@ -456,8 +456,8 @@ function applyChrome(){const r=document.documentElement.style;
   document.title=TH.name+' deck builder'}
 const PAL=()=>ROLES.map(k=>({n:(TH.n&&TH.n[k])||ROLE_NAMES[k],h:TH.c[k]}));
 const BUILTIN=()=>TH.photos;
-const HEADFONTS={'Funnel Display':"'Funnel Display','Funnel Sans',system-ui,sans-serif",'Funnel Sans':"'Funnel Sans',system-ui,sans-serif"};
-const BODYFONTS={'IBM Plex Sans':"'IBM Plex Sans',system-ui,sans-serif",'Funnel Sans':"'Funnel Sans',system-ui,sans-serif",'IBM Plex Mono':"'IBM Plex Mono',ui-monospace,monospace"};
+const HEADFONTS={'Funnel Display':"'Funnel Display',system-ui,sans-serif"};
+const BODYFONTS={'IBM Plex Sans':"'IBM Plex Sans',system-ui,sans-serif",'IBM Plex Mono':"'IBM Plex Mono',ui-monospace,monospace"};
 
 function lum(hex){const n=parseInt(hex.slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;const f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(r)+.7152*f(g)+.0722*f(b)}
 const isDark=hex=>lum(hex)<0.2;

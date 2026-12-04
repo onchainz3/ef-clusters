@@ -10,7 +10,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Funnel+Sans:wght@300..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: a graphics standards manual. White paper, black type, a 12-column grid with a
    left margin column (columns 1–3) for section numbers and notes, content in columns 4–12.
@@ -19,13 +19,12 @@
   --paper:#FFFFFF; --ink:#141414; --grey:#6B6B6B; --faint:#DADADA; --wash:#F3F3F1; --strong:#141414;
   --b-dark:#1E1F2E; --b-light:#F2F1EE; --b-ink:#1E1F2E; --b-ondark:#F4F3F0;
   --b-primary:#9E69AC; --b-accent:#0DAFD2; --b-text:#1E1F2E;
-  --f-sans:'Funnel Sans','Helvetica Neue',Helvetica,Arial,sans-serif;
-  --f-display:'Funnel Display','Funnel Sans','Helvetica Neue',Helvetica,Arial,sans-serif;
+  --f-display:'Funnel Display','Helvetica Neue',Helvetica,Arial,sans-serif;
   --f-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-sans);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-display);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -85,7 +84,7 @@ h1{font-weight:500;font-size:clamp(44px,7vw,96px);line-height:.95;letter-spacing
 #heroFrame{border:0;container-type:inline-size}
 .hb{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:2.2cqw;padding:0 0 0 5.5cqw;color:#FFFFFF;pointer-events:none;max-width:44%}
 .hb svg{height:3.6cqw;width:auto;color:#FFFFFF}
-.hb h2{margin:0;font-family:'Funnel Display','Funnel Sans',sans-serif;font-weight:800;font-size:6.4cqw;line-height:.95;letter-spacing:-.02em}
+.hb h2{margin:0;font-family:'Funnel Display',sans-serif;font-weight:800;font-size:6.4cqw;line-height:.95;letter-spacing:-.02em}
 .hb p{margin:0;font-size:1.55cqw;line-height:1.35;opacity:.85;max-width:30ch}
 .inherit{display:inline-block;margin-top:18px;font-family:var(--f-mono);font-size:12px;border:1px solid var(--ink);padding:5px 9px}
 
@@ -189,13 +188,13 @@ select{width:100%;background:var(--paper);border:1px solid var(--faint);padding:
 @media (max-width:640px){.logo-grid{grid-template-columns:1fr}}
 .dkc{display:block;position:relative;aspect-ratio:1456/819;overflow:hidden;border:1px solid var(--faint)}
 .dkc:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.dkc-in{position:absolute;left:0;top:0;width:1456px;height:819px;transform-origin:0 0;color:#FFFFFF;font-family:'Funnel Sans',sans-serif}
+.dkc-in{position:absolute;left:0;top:0;width:1456px;height:819px;transform-origin:0 0;color:#FFFFFF;font-family:'Funnel Display',sans-serif}
 .dkc-ph{position:absolute;right:0;top:0;bottom:0;overflow:hidden}
 .dkc-cv{position:absolute;left:199px;top:150px;width:640px}
 .dkc-tag{display:inline-block;padding-bottom:6px;border-bottom:2px solid;font-size:17px;letter-spacing:.09em;text-transform:uppercase;font-weight:500}
 .dkc-t{display:flex;gap:28px;margin:40px 0 34px;align-items:stretch}
 .dkc-t i{display:block;flex:none;width:28px}
-.dkc-t div{font-family:'Funnel Display','Funnel Sans',sans-serif;font-weight:800;font-size:68px;line-height:1.1;letter-spacing:-.0156em;padding-top:6px}
+.dkc-t div{font-family:'Funnel Display',sans-serif;font-weight:800;font-size:68px;line-height:1.1;letter-spacing:-.0156em;padding-top:6px}
 .dkc-r{display:flex;align-items:center;gap:28px;margin-bottom:38px;font-size:26px;font-weight:600;line-height:1.2}
 .dkc-r i{display:block;flex:none;width:28px;height:28px}
 .dkc-ft i{position:absolute;left:0;bottom:16px;width:6px;height:30px}
@@ -361,16 +360,15 @@ footer{border-top:1px solid var(--ink);padding-block:16px 32px;font-size:12px;co
   <section class="sec" id="s3"><div class="page">
     <div class="sh row"><div class="num">3.0</div><h2>Typography</h2><div class="run"></div></div>
     <div class="row">
-      <div class="c-margin"><p class="intro">Three families for the whole Foundation. Funnel Display sets headings; Funnel Sans sets text; IBM Plex Mono sets the lockup and tags. Set flush left, ragged right.</p>
+      <div class="c-margin"><p class="intro">Two families for the whole Foundation. Funnel Display sets headings and text; IBM Plex Mono sets the lockup and tags. Set flush left, ragged right.</p>
         <div class="actions" style="margin-top:0">
           <a class="btn primary" href="https://fonts.google.com/specimen/Funnel+Display" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Download Funnel Display ↗</a>
-          <a class="btn primary" href="https://fonts.google.com/specimen/Funnel+Sans" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Download Funnel Sans ↗</a>
           <a class="btn primary" href="https://fonts.google.com/specimen/IBM+Plex+Mono" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Download IBM Plex Mono ↗</a>
         </div></div>
       <div class="c-main">
         <div class="specimens">
           <div class="specimen"><div><div class="aa" style="font-weight:700;font-family:var(--f-display)">Aa</div><p class="small grey" style="margin:10px 0 0">Funnel Display Bold / Semibold<br>Headings</p></div><div class="set" style="font-weight:700;font-family:var(--f-display)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp;—.,:;</div></div>
-          <div class="specimen"><div><div class="aa" style="font-weight:400">Aa</div><p class="small grey" style="margin:10px 0 0">Funnel Sans Regular<br>Text, 15/22</p></div><div class="set" style="font-weight:400;font-size:17px">Ethereum reaches users through wallets, applications and transaction infrastructure. Defaults decide what reaches them.</div></div>
+          <div class="specimen"><div><div class="aa" style="font-weight:400;font-family:var(--f-display)">Aa</div><p class="small grey" style="margin:10px 0 0">Funnel Display Regular<br>Text, 15/22</p></div><div class="set" style="font-weight:400;font-size:17px;font-family:var(--f-display)">Ethereum reaches users through wallets, applications and transaction infrastructure. Defaults decide what reaches them.</div></div>
           <div class="specimen"><div><div class="aa mono" style="font-size:clamp(52px,7vw,92px)">Aa</div><p class="small grey" style="margin:10px 0 0">IBM Plex Mono Regular<br>Lockup, tags, data</p></div><div class="set mono" style="font-size:15px">ethereum foundation<br>access layer<br>IN PRODUCTION · PUBLIC ALPHA</div></div>
         </div>
         <p class="label" style="margin:40px 0 0">3.1 Emphasis</p>
@@ -461,7 +459,7 @@ const BASE = {
     dark:'#1E1F2E', light:'#F2F1EE', ink:'#1E1F2E', onDark:'#F4F3F0',
     primary:'#9E69AC', accent:'#0DAFD2', secondary:'#F58B77', muted:'#8A8C99', neutral:'#E0E0E1'
   },
-  type:{ display:'Funnel Display', displayWeight:700, body:'Funnel Sans', mono:'IBM Plex Mono' },
+  type:{ display:'Funnel Display', displayWeight:700, body:'Funnel Display', mono:'IBM Plex Mono' },
   grid:{ unit:'square', columns:12, margins:'6.5% of width', pageNumbers:true },
   pixel:{ mode:'clusters', dir:'none', size:48, density:40, bg:'light', fg:'trio' },
   grain:.07,
@@ -880,7 +878,7 @@ function renderInheritance(B){
   const st = (fixed, key) => fixed ? '<span class="pill fixed">Fixed</span>' : isBase ? '<span class="pill inh">Base</span>' : (own[key] !== undefined ? '<span class="pill own">Add-on</span>' : '<span class="pill inh">Inherited</span>');
   const rows = [
     ['Logo and lockup', true, null, isBase ? 'Full-colour glyph + wordmark. Wordmark in white on dark grounds, in ink on light grounds' : `EF diamond + “ethereum foundation / ${esc(B.lockup)}” in mono. Type in white on dark, ink on light`],
-    ['Typography', true, null, `${B.type.display} (headings) / ${B.type.body} (text) / ${B.type.mono} (lockup, tags)`],
+    ['Typography', true, null, `${B.type.display} (headings and text) / ${B.type.mono} (lockup, tags)`],
     ['Layout grid', true, null, '12 columns, margins, page numbers, lockup position'],
     ['Palette', false, 'color', `<span class="mono">${esc(B.color.dark)} · ${esc(B.color.primary)} · ${esc(B.color.accent)}</span>`],
     ['Pixel pattern', false, 'pixel', `${MODE_NAMES[B.pixel.mode]}, ${DIR_NAMES[B.pixel.dir]}, ${B.pixel.size}px, ${B.pixel.density}%`],

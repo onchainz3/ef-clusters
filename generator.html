@@ -6,7 +6,7 @@
 <title>Pixel Grid Background Generator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500..800&family=Funnel+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   /* Layout: control rail on the left, live canvas on the right. The rail takes the cluster's dark colour,
      controls take its accent, so the tool itself wears the theme it is generating. */
@@ -17,11 +17,11 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
-  body{background:var(--bg);color:var(--text);font-family:'Funnel Sans','Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;-webkit-font-smoothing:antialiased;overflow:hidden;transition:background .2s ease}
+  body{background:var(--bg);color:var(--text);font-family:'Funnel Display','Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;-webkit-font-smoothing:antialiased;overflow:hidden;transition:background .2s ease}
   .app{display:flex;height:100%;width:100%}
   .rail{width:320px;flex:0 0 320px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;overflow-y:auto}
   .rail-head{padding:20px 20px 18px;border-bottom:1px solid var(--line)}
-  .rail-head h1{font-size:16px;font-weight:600;letter-spacing:-.01em;font-family:'Funnel Display','Funnel Sans',sans-serif}
+  .rail-head h1{font-size:16px;font-weight:600;letter-spacing:-.01em;font-family:'Funnel Display',sans-serif}
   .rail-head p{margin-top:4px;color:var(--muted);font-size:12px;max-width:34ch}
   .rail-head a{color:var(--muted);font-size:12px;display:inline-block;margin-top:10px}
   .group{padding:16px 20px;border-bottom:1px solid var(--line);display:grid;gap:10px}
