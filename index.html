@@ -318,6 +318,7 @@ footer{border-top:1px solid var(--ink);padding-block:16px 32px;font-size:12px;co
       <div>
         <p class="label" style="margin:0 0 6px">Contents</p>
         <ol class="toc" id="toc"></ol>
+        <a class="btn primary" id="tocSite" style="display:inline-block;text-decoration:none;margin-top:14px" target="_blank" rel="noopener" hidden>Visit the live site ↗</a>
       </div>
     </div>
     <div class="c-main">
@@ -1175,11 +1176,14 @@ function renderTokens(){
 }
 
 const SECTIONS = [['s1','Logotype'],['s2','Colour'],['s3','Typography'],['s4','Pixel grid backgrounds'],['s5','Imagery'],['s6','Applications']];
-function renderToc(){
+function renderToc(B){
   const items = current === 'base'
     ? clusterIds().map((id, i) => [`ov-${id}`, displayName(id), `${i+1}.0`])
     : SECTIONS.map(([id, n], i) => [id, n, `${i+1}.0`]);
   $('toc').innerHTML = items.map(([id, n, num]) => `<li><button data-go="${id}"><span>${num}</span>${esc(n)}</button></li>`).join('');
+  const site = $('tocSite'), w = B && B.website;
+  site.hidden = !w;
+  if (w) site.href = w.url;
 }
 function renderOverview(){
   const isBase = current === 'base';
@@ -1220,7 +1224,7 @@ function renderOverview(){
 function renderAll(resetGenerator = true){
   if (!brandIds().includes(current)) current = DEFAULT_ID;
   const B = resolve(current);
-  applyTheme(B); renderSwitch(); renderToc(); renderHero(B); renderOverview(); renderColors(B);
+  applyTheme(B); renderSwitch(); renderToc(B); renderHero(B); renderOverview(); renderColors(B);
   renderLogotype(B); renderDeckLink(); renderMotion(B); renderHighlights(B); renderImagery(B); renderWebsite(B); renderTemplates(B);
   if (resetGenerator || !genOpts) resetGen(); else { syncGenUI(); renderGen(); }
 }
